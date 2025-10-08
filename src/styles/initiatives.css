@@ -1,0 +1,113 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;800&display=swap");
+
+.initiatives-section {
+  padding: 4rem 2rem;
+  background: #ffffff;
+  font-family: "Inter", sans-serif;
+  text-align: center;
+}
+
+/* Title & underline */
+.initiatives-title {
+  position: relative;
+  display: inline-block;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(to right, #0f766e, #134d47, #0f766e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.initiatives-underline {
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  transform: translateX(-50%) scaleX(0);
+  width: 60%;
+  height: 4px;
+  background: linear-gradient(to right, #0f766e, #134d47, #0f766e);
+  transform-origin: left center;
+  border-radius: 2px;
+}
+
+/* Grid layout */
+.initiatives-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 3rem;
+}
+
+/* Glassmorphic card style */
+.initiative-card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 1.5rem;
+  padding: 2rem 1.5rem;
+  width: 100%;
+  max-width: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  box-shadow: 0 10px 25px rgba(15, 118, 110, 0.15);
+}
+
+.initiative-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 20px 40px rgba(15, 118, 110, 0.25);
+}
+
+.initiative-icon {
+  font-size: 2.5rem;
+  background: linear-gradient(135deg, #0f766e, #134d47);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 15px;
+}
+
+.initiative-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #0f766e;
+}
+
+.initiative-description {
+  font-size: 0.95rem;
+  color: #1f1b2e;
+  margin-bottom: 1rem;
+}
+
+.initiative-cta {
+  background: #0f766e;
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.initiative-cta:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(15, 118, 110, 0.25);
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .initiatives-title {
+    font-size: 2rem;
+  }
+
+  .initiative-card {
+    max-width: 220px;
+    padding: 1.5rem 1rem;
+  }
+}

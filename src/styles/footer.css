@@ -1,0 +1,129 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap");
+
+.footer-section {
+  background: #0f766e; /* brand teal */
+  font-family: "Inter", sans-serif;
+  color: #ffffff; /* text in white for contrast */
+  padding: 3rem 2rem 1.5rem;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Logo */
+.footer-brand img {
+  width: 140px;
+  height: auto;
+  object-fit: contain;
+  filter: brightness(0) invert(1); /* optional if logo has dark text, make it white */
+}
+
+/* Navigation */
+.footer-nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-nav a {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+  color: #a7f3d0; /* lighter accent on hover */
+}
+
+/* Social Media */
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.1rem;
+  margin-right: 15px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-social a:hover {
+  color: #a7f3d0;
+  transform: scale(1.2);
+}
+
+/* Newsletter */
+.footer-newsletter form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.footer-newsletter input[type="email"] {
+  padding: 10px 15px;
+  border-radius: 50px;
+  border: none;
+  flex: 1 1 200px;
+  font-size: 0.95rem;
+}
+
+.footer-newsletter button {
+  padding: 10px 25px;
+  border-radius: 50px;
+  border: none;
+  background: #ffffff; /* white button for contrast */
+  color: #0f766e; /* text in brand color */
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.footer-newsletter button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.25);
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #d1fae5; /* subtle lighter text */
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: center;
+  }
+
+  .footer-nav ul {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .footer-newsletter form {
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-newsletter input[type="email"] {
+    flex: unset;
+    width: 100%;
+  }
+}

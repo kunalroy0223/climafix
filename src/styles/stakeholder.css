@@ -1,0 +1,88 @@
+/* stakeholders.css */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap");
+
+.stakeholders-section {
+  padding: 4rem 2rem;
+  background: #ffffff;
+  font-family: "Inter", sans-serif;
+  text-align: center;
+}
+
+.stakeholders-title {
+  display: inline-block;
+  font-size: 2.5rem;
+  font-weight: 800;
+  position: relative;
+  margin-bottom: 3rem;
+  background: linear-gradient(to right, #0f766e, #134d47, #0f766e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.stakeholders-underline {
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%) scaleX(0);
+  width: 60%;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(to right, #0f766e, #134d47, #0f766e);
+  transform-origin: center center;
+}
+
+.stakeholders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+    overflow-x: hidden; /* add */
+
+}
+
+.stakeholder-card {
+  background: #ffffff;
+  padding: 2rem 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.stakeholder-card:hover {
+  transform: translateY(-10px) scale(1.05) rotateZ(1deg);
+  box-shadow: 0 20px 40px rgba(0, 184, 255, 0.15);
+}
+
+.stakeholder-icon {
+  font-size: 2.5rem;
+  color: #0f766e;
+  margin-bottom: 1rem;
+}
+
+.stakeholder-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #1f1b2e;
+}
+
+.stakeholder-description {
+  font-size: 1rem;
+  color: #4b4b4b;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .stakeholders-title {
+    font-size: 2rem;
+  }
+  .stakeholder-card {
+    padding: 1.5rem 1rem;
+  }
+}

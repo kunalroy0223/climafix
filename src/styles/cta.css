@@ -1,0 +1,118 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;800&display=swap");
+
+/* ===== CTA Section ===== */
+.cta-section {
+  padding: 4rem 2rem;
+  background: #ffffff; /* Crisp white background */
+  font-family: "Inter", sans-serif;
+  text-align: center;
+}
+
+/* ===== Title & Underline ===== */
+.cta-title {
+  position: relative;
+  display: inline-block;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(to right, #0f766e, #134d47, #0f766e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.cta-underline {
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  transform: translateX(-50%) scaleX(0);
+  width: 60%;
+  height: 4px;
+  background: linear-gradient(to right, #0f766e, #134d47, #0f766e);
+  transform-origin: left center;
+  border-radius: 2px;
+}
+
+/* ===== Subtitle / Supporting Text ===== */
+.cta-subtitle {
+  font-size: 1.05rem;
+  color: #1f1b2e;
+  max-width: 700px;
+  margin: 1.5rem auto 0;
+  line-height: 1.6;
+}
+
+/* ===== Buttons Container ===== */
+.cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center; /* Center buttons */
+  margin-top: 2.5rem;
+  flex-wrap: wrap;
+}
+
+/* ===== Buttons ===== */
+.cta-primary,
+.cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 10px 25px;
+  border-radius: 50px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  min-width: 180px; /* ensures both buttons match width based on longer text */
+  box-sizing: border-box;
+}
+
+/* Primary Button */
+.cta-primary {
+  background: linear-gradient(135deg, #0f766e, #134d47);
+  color: #ffffff;
+}
+
+.cta-primary:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 15px 35px rgba(15, 118, 110, 0.25);
+}
+
+/* Secondary Button */
+.cta-secondary {
+  background: #f0f0f0;
+  color: #1f1b2e;
+}
+
+.cta-secondary:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Responsive ===== */
+@media screen and (max-width: 768px) {
+  .cta-title {
+    font-size: 2rem;
+  }
+
+  .cta-subtitle {
+    font-size: 1rem;
+    padding: 0 10px;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+  }
+
+  .cta-primary,
+  .cta-secondary {
+    min-width: 160px; /* smaller but still uniform on mobile */
+    padding: 10px 20px;
+  }
+}

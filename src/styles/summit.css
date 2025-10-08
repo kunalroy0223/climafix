@@ -1,0 +1,176 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;800&display=swap");
+
+/* ===== General Section Styling ===== */
+.summit-spotlight {
+  padding: 4rem 2rem;
+  background: #fff; /* white background */
+  color: #1f1b2e; /* dark text for contrast */
+  font-family: "Inter", "DM Sans", Arial, sans-serif;
+  text-align: center;
+}
+
+/* ===== Header ===== */
+.summit-header {
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.section-title {
+  position: relative;
+  display: inline-block;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(to right, #0f766e, #134d47, #0f766e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ===== Animated Underline (exact same as About) ===== */
+.section-underline {
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  transform: translateX(-50%) scaleX(0);
+  width: 60%;
+  height: 4px;
+  background: linear-gradient(to right, #0f766e, #134d47, #0f766e);
+  transform-origin: left center;
+  border-radius: 2px;
+}
+
+/* ===== Content Paragraph ===== */
+.summit-content p {
+  max-width: 800px;
+  margin: 0 auto 3rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #1f1b2e;
+}
+
+/* ===== Image / Visual ===== */
+.summit-visual {
+  margin-bottom: 3rem;
+}
+
+.summit-visual img {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 1rem;
+  box-shadow: 0 20px 50px rgba(0, 184, 255, 0.1);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.summit-visual img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 25px 60px rgba(0, 184, 255, 0.2);
+}
+
+/* ===== Stats Grid ===== */
+.summit-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 3rem;
+}
+
+.stat {
+  flex: 1 1 180px; /* base width */
+  max-width: 220px; /* prevent too large on big screens */
+  background: #f5f9ff; /* subtle blue-white card */
+  padding: 25px 20px;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.4s ease, background 0.4s ease, box-shadow 0.4s ease;
+}
+
+.stat:hover {
+  transform: translateY(-8px);
+  background: #e0f0ff;
+  box-shadow: 0 15px 35px rgba(0, 184, 255, 0.2);
+}
+
+.stat-icon {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: #0f766e;
+}
+
+.counter {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 5px;
+  display: block;
+  color: #134d47;
+}
+
+/* ===== CTA Button with Border Animation ===== */
+.cta-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 15px 35px;
+  border: 2px solid transparent;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #0f766e, #134d47);
+  color: #ffffff;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  z-index: 1;
+}
+
+.cta-button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50px;
+  padding: 2px;
+  background: linear-gradient(135deg, #34d399, #10b981, #0f766e);
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.cta-button:hover::before {
+  opacity: 1;
+}
+
+.cta-button:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 184, 255, 0.3);
+}
+
+/* ===== Responsive ===== */
+@media screen and (max-width: 768px) {
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .summit-content p {
+    font-size: 1rem;
+  }
+
+  .stat {
+    flex: 1 1 140px; /* smaller width on small screens */
+    max-width: 160px;
+    padding: 20px 15px;
+  }
+
+  .cta-button {
+    font-size: 1rem;
+    padding: 12px 30px;
+  }
+}
